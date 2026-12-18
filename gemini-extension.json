@@ -1,0 +1,11 @@
+{
+  "name": "boxcash",
+  "version": "1.0.0",
+  "description": "BoxCash: finanças pessoais e empresariais com IA. Consulte saldos, lançamentos, contas a pagar e receber, cartões e relatórios, e registre movimentações com confirmação, direto do Gemini.",
+  "mcpServers": {
+    "boxcash": {
+      "httpUrl": "https://boxcash.ai/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
